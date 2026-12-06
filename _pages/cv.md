@@ -12,13 +12,13 @@ permalink: /cv/
 
 ## Objective
 One or two sentences: what you are studying, and what you are looking for next.
-
+Studying Mechanical Engineering, hoping to pursue a career in automotives or aerospace. 
 ---
 
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: May, 2029
 
 ---
 
@@ -26,32 +26,10 @@ One or two sentences: what you are studying, and what you are looking for next.
 - **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
 - **Programming:** Python, MATLAB  
 - **Tools:** 3D Printing, Laser Cutting  
-
----
-
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
-
----
-
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
-
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+Steering member on Cornell Electric Vehicles in charge of the manual and autonomous braking systems. 
 
 ---
 
