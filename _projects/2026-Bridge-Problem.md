@@ -7,9 +7,6 @@ image: /assets/images/truss-image.jpg
 imagealt: Howe truss
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
 ## Project overview
 
 The Ithaca community is planning a lightweight pedestrian bridge across a narrow gorge. The bridge has to carry pedestrians safely while using as little material as possible. For this project I was hired to design a truss for it. That meant choosing a truss layout, picking the material and cross-section of each member, checking that the structure meets the required factor of safety, and keeping the total weight as low as I could.
